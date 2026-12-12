@@ -30,9 +30,9 @@ See [the download page](https://mcsrranked.com/download) or [the installation gu
 
 Follow [this video](<https://youtu.be/l-q-_4R8_6M>) for a tutorial to set up Minecraft for speedrunning. It goes through everything from setting up Prism Launcher to installing mods and practice maps, so it's highly recommended to watch this first. It mainly focuses on Windows; see [here for Linux](#linux) and [here for macOS](#macos) for more setup resources.
 
-The most important things to learn when starting out are bastion routes and one-cycling. Watch [these videos](<https://www.youtube.com/playlist?list=PL7Q35RXRsOR-udeKzwlYGJd0ZrvGJ0fwu>) for introductory bastion routes and [this video](<https://youtu.be/JaVyuTyDxxs>) for one-cycling.
+The most important things to learn when starting out are bastion routes and one-cycling – see the below guide.
 
-In general, it's a good idea to watch top runs and top runners' streams to get a feel of how a speedrun goes. Here's a [more comprehensive playlist](<https://www.youtube.com/playlist?list=PLwJbTWLH-1dakBZaROfNJZ-m59OQg_hFp>) and a [full comprehensive guide](<https://metafy.gg/guides/view/ultimate-minecraft-speedrun-guide-cIzfjeTmwOm>), but since they cover a lot of strategies it may seem overwhelming at first, so take it easy.
+In general, it's a good idea to watch top runs and top runners' streams to get a feel of how a speedrun goes. Here's a [full comprehensive guide](<https://metafy.gg/guides/view/ultimate-minecraft-speedrun-guide-cIzfjeTmwOm>), but since it covers a lot of strategies it may seem overwhelming at first, so take it easy.
 
 ## My game fails to launch or crashes while playing
 
@@ -261,7 +261,7 @@ In the title screen, go to Options > Click the Book & Quill (top right) > Sodium
 
 This is known as a ghost nether or phantom nether. Once you get this, if it isn't just Minecraft lagging a lot, there's nothing you can do about it, since you've basically crashed (so you'll need to restart Minecraft).
 
-You can help us determine the cause of this issue. If you experience this, paste your [log file](#crashes) in #bug-report in the [Ranked discord server](https://discord.mcsrranked.com/).
+You can help us determine the cause of this issue. If you experience this, paste your [log file](#crashes) in #bug-report in the [Ranked discord server](https://discord.mcsrranked.com/). A [thread dump](https://frontcage.com/t/how-to-capture-a-thread-dump/91) captured during this issue would also help a lot.
 
 ## Ninjabrain Bot appears like a zip file, double-clicking it doesn't run it {#jarfix}
 
@@ -271,7 +271,7 @@ If you're having issues with .jar programs on Windows, download and run **Jarfix
 
 To troubleshoot MiniPracticeKit not working, please verify the following:
 - A file that's at least 20 KB named **exactly** "hotbar" or "hotbar.nbt", __not__ "hotbar (1).nbt" or similar, exists in your .minecraft folder.
-- You are pressing your **Hotbar slot 1** hotkey while holding your **Load hotbar** hotkey, and both of these aren't conflicting with other hotkeys.
+- You are pressing your **Hotbar slot 1** hotkey while holding your **Load hotbar activator** hotkey, and both of these aren't conflicting with other hotkeys.
 
 ## I can't press F3 without holding Fn / some F3 keys don't work {#fnlock}
 
