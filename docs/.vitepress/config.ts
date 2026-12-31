@@ -161,15 +161,9 @@ export default defineConfig({
           base: '/playoffs',
           items: [
             { text: 'Rules', link: '/rules' },
-            { text: 'Phase Point', link: '/phase_point' },
-            {
-              text: 'MCSR Ranked Playoffs',
-              items: [
-                { text: 'Main Bracket (Playoffs)', link: '/bracket' },
-                { text: 'Last-Chance Qualifiers', link: '/last_chance_qualifiers' },
-                { text: 'Midseason Showdown', link: '/midseason_showdown' },
-              ]
-            }
+            { text: 'Phase Qualifiers', link: '/phase_qualifiers' },
+            { text: 'Last Chance Qualifier', link: '/last_chance_qualifier' },
+            { text: 'Bracket', link: '/bracket' },
           ]
         },
       ],
