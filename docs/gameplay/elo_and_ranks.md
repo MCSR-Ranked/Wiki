@@ -43,4 +43,4 @@ They are further separated into Divisions as follows:
 
 On a season end, all players will become unranked and have to play [placement matches](#placement-matches) to receive their new Elo.
 
-Seasons are separated by 4 phases, each a month long. See all about the phase system here: [Phase Points](../playoffs/phase_point.md)
+Seasons are separated by 4 phases, each a month long. See more about the phase system here: [Phase Qualifiers](../playoffs/phase_qualifiers.md)

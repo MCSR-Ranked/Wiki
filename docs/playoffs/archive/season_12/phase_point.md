@@ -1,3 +1,6 @@
+::: warning
+This page describes the Season 12 Playoffs format and is outdated. See the [current Playoffs format](/playoffs/).
+:::
 # Phase Point System
 
 ## System Explanation

@@ -1,3 +1,6 @@
+::: warning
+This page describes the Season 12 Playoffs format and is outdated. See the [current Playoffs format](/playoffs/).
+:::
 # Last-Chance Qualifiers
 The Playoffs Qualifier will be a one-day event. 
 All players with **__Top 100 in phase points leaderboard__** from last season will be automatically invited. Learn more about the phase point system [here](./phase_point).

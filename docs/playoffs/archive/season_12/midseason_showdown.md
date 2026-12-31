@@ -1,3 +1,6 @@
+::: warning
+This page describes the Season 12 Playoffs format and is outdated. See the [current Playoffs format](/playoffs/).
+:::
 # Midseason Showdown
 The Midseason Showdown will be a one-day event.
 All players with **__Top 100 in phase points leaderboard__** by the end of [Phase](./phase_point) 2 will be automatically invited. 

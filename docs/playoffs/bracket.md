@@ -1,12 +1,12 @@
-# Main Bracket (Playoffs)
+# Bracket
+Bracket will be the final post-season tournament of each season's Playoffs. 16 players participate in the event, and it takes place over four days across two weekends. The top 12 [playoff point](./phase_qualifiers#playoff-points) earners across the season and the top 4 players from the [Last Chance Qualifier](./last_chance_qualifier) qualify.
 
-The Main Bracket, also known as the **Playoffs**, is a four-day event.  
-It follows a 1v1 single-elimination format.
+A single elimination bracket format is used for Bracket, with the added feature that the two losers of the two semifinals will play each other in a "3rd place" series. Grand finals is a best of 7 games, and all other series are best of 5 games.
 
 ## Seeding System
-At the end of the season, the 12 players with the most **_phase points_** will be automatically invited and seeded 1 through 12 accordingly. Four additional players, seeded 13 through 16, will qualify through the [Last-Chance Qualifiers](./last_chance_qualifiers). Learn more about the phase point system [here](./phase_point).
+After the [Phase 4 Qualifier](./phase_qualifiers), the 12 players with the most **_playoff points_** will be automatically invited. Four additional players will qualify through the Last Chance Qualifier. All 16 players are seeded based on [playoff points](./phase_qualifiers#rankings-and-ties).
 
-Players seeded 1 through 7 will each choose their opponent from a pool of 8 players, which includes players seeded 9 through 12 and the 4 players who qualified through the [Last-Chance Qualifiers](./last_chance_qualifiers). The final unchosen player will be automatically assigned to the player seeded 8.
+Players seeded 1 through 7 will each choose their opponent from a pool of 8 players, which includes players seeded 9 through 12 and the 4 players who qualified through the Last Chance Qualifier. The final unchosen player will be automatically assigned to the player seeded 8.
 
 ## Rounds
 The bracket consists of four rounds. In each round, both players will play the same seed simultaneously, and the player who completes the game first will take the seed.
