@@ -164,6 +164,25 @@ export default defineConfig({
             { text: 'Phase Qualifiers', link: '/phase_qualifiers' },
             { text: 'Last Chance Qualifier', link: '/last_chance_qualifier' },
             { text: 'Bracket', link: '/bracket' },
+            {
+              text: 'Archive',
+              collapsed: true,
+              items: [
+                {
+                  text: 'Season 12',
+                  collapsed: true,
+                  link: '/',
+                  base: '/playoffs/archive/season_12',
+                  items: [
+                    { text: 'Rules', link: '/rules' },
+                    { text: 'Phase Point', link: '/phase_point' },
+                    { text: 'Main Bracket (Playoffs)', link: '/bracket' },
+                    { text: 'Last-Chance Qualifiers', link: '/last_chance_qualifiers' },
+                    { text: 'Midseason Showdown', link: '/midseason_showdown' },
+                  ]
+                },
+              ]
+            },
           ]
         },
       ],
